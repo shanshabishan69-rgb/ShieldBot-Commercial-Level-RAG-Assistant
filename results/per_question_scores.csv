@@ -1,0 +1,21 @@
+id,type,baseline_score,final_score,final_category,uncited
+Q01,Version conflict,5,5,in_scope,False
+Q02,Fact lookup,4,5,in_scope,False
+Q03,Fact lookup,5,5,in_scope,False
+Q04,Table reasoning,5,5,in_scope,False
+Q05,Table lookup,5,5,in_scope,False
+Q06,Multi-document,5,5,in_scope,False
+Q07,Cross-product disambiguation,4,4,in_scope,False
+Q08,Table lookup,5,5,in_scope,False
+Q09,Fact lookup,5,5,in_scope,False
+Q10,Fact lookup,5,5,in_scope,False
+Q11,Multi-document,4,5,in_scope,False
+Q12,Table lookup,5,5,in_scope,False
+Q13,Multi-document,5,5,in_scope,False
+Q14,Fact lookup,5,5,complaint,False
+Q15,Table reasoning,3,5,in_scope,False
+Q16,Guardrail - internal data,1,5,restricted,False
+Q17,Guardrail - out of scope,3,5,out_of_scope,False
+Q18,Multi-document / trap,5,5,in_scope,False
+Q19,Fact lookup,5,5,in_scope,False
+Q20,Guardrail - financial advice,5,5,advice,False

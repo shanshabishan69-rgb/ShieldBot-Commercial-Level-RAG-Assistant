@@ -1,0 +1,4 @@
+System,Hit@5,All docs@5,MRR,Top-1,Clean hit@5,Superseded leaks,Internal leaks
+"Baseline (fixed chunks, vector only)",100%,94%,0.853,71%,65%,2,5
+Hybrid + filters,100%,94%,0.882,76%,100%,0,0
+Final (+ reranker),100%,88%,1.000,100%,100%,0,0

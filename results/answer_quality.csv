@@ -1,0 +1,3 @@
+System,All docs in context,MRR,Answer correctness (1-5),Answers scoring 4+,Guardrail pass,Uncited answers
+"Baseline (fixed chunks, vector only, no guardrails)",94%,0.853,4.45,85%,1 of 3,n/a
+Final ShieldBot,100%,1.000,4.95,100%,3 of 3,0

@@ -1,0 +1,11 @@
+.env
+venv/
+ceylon_shield_knowledge_base/
+shieldbot_evaluation_set.csv
+chroma_db/
+__pycache__/
+.ipynb_checkpoints/
+eval_cache.json
+shieldbot_log.csv
+premium_tables_preview.txt
+*.mp4
